@@ -105,7 +105,5 @@ RTL designs from the NTI *Digital IC Design using FPGA* course, built with Intel
 ---
 
 <p align="center">
-  <i>Building digital hardware, one RTL block at a time.
-
-.</i>
+  <i>Building digital hardware, one RTL block at a time.<i>
 </p>
