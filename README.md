@@ -105,5 +105,7 @@ RTL designs from the NTI *Digital IC Design using FPGA* course, built with Intel
 ---
 
 <p align="center">
-  <i>From RTL to GDSII, one clock domain at a time.</i>
+  <i>Building digital hardware, one RTL block at a time.
+
+.</i>
 </p>
